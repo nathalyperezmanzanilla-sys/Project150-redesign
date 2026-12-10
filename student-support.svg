@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-labelledby="title desc">
+<title id="title">Students supporting one another</title><desc id="desc">A calm editorial illustration of two students with books and a growing plant.</desc>
+<rect width="760" height="760" fill="#e8edf1"/>
+<circle cx="590" cy="155" r="93" fill="#dfc98e" opacity=".8"/>
+<path d="M0 575 Q180 500 365 580 T760 560 V760 H0Z" fill="#d8e0e5"/>
+<rect x="82" y="112" width="596" height="500" rx="8" fill="#f6f3ed"/>
+<path d="M140 500 Q150 300 280 270 Q410 250 420 500Z" fill="#b7c5cf"/>
+<path d="M420 500 Q430 310 565 300 Q665 300 650 500Z" fill="#d8c79f"/>
+<circle cx="270" cy="270" r="62" fill="#b8795d"/>
+<path d="M208 267 Q220 185 290 195 Q345 205 335 276 Q305 225 255 245Z" fill="#263d59"/>
+<path d="M190 500 Q200 360 270 345 Q350 360 375 500Z" fill="#263d59"/>
+<circle cx="545" cy="292" r="59" fill="#d7a27d"/>
+<path d="M487 285 Q485 210 555 220 Q610 230 602 290 Q570 250 525 260Z" fill="#172b46"/>
+<path d="M455 500 Q465 375 545 355 Q630 370 650 500Z" fill="#b99a55"/>
+<rect x="292" y="410" width="150" height="112" rx="5" fill="#fff" stroke="#b99a55" stroke-width="7" transform="rotate(-8 292 410)"/>
+<path d="M325 445 l80 -12 M330 465 l75 -12" stroke="#c7d0d7" stroke-width="6" stroke-linecap="round"/>
+<rect x="365" y="520" width="210" height="18" rx="9" fill="#b99a55"/>
+<path d="M475 520 Q455 465 420 450 M475 520 Q500 455 540 442 M475 520 Q470 455 470 420" stroke="#66816f" stroke-width="10" fill="none" stroke-linecap="round"/>
+<ellipse cx="416" cy="448" rx="27" ry="13" fill="#8aa28b" transform="rotate(25 416 448)"/>
+<ellipse cx="542" cy="438" rx="29" ry="14" fill="#8aa28b" transform="rotate(-25 542 438)"/>
+<ellipse cx="470" cy="416" rx="27" ry="13" fill="#66816f" transform="rotate(-80 470 416)"/>
+<text x="380" y="675" text-anchor="middle" fill="#172b46" font-family="Georgia,serif" font-size="26">A brighter future begins here</text>
+</svg>

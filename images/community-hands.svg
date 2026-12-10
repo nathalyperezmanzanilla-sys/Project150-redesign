@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+<title id="title">Community support helps students grow</title><desc id="desc">An abstract illustration of two hands supporting a growing plant.</desc>
+<rect width="760" height="520" fill="#e8edf1"/>
+<circle cx="570" cy="110" r="62" fill="#dfc98e"/>
+<path d="M0 390 Q170 310 360 380 T760 360 V520 H0Z" fill="#d5dfe4"/>
+<path d="M115 390 Q185 310 290 340 L365 380 Q405 400 385 430 Q370 450 340 435 L255 400 Q220 445 160 448 L95 430Z" fill="#c58d70"/>
+<path d="M645 390 Q575 310 470 340 L395 380 Q355 400 375 430 Q390 450 420 435 L505 400 Q540 445 600 448 L665 430Z" fill="#b8795d"/>
+<path d="M380 370 Q365 285 330 245 M380 370 Q405 275 455 235 M380 370 Q380 270 385 210" stroke="#66816f" stroke-width="13" fill="none" stroke-linecap="round"/>
+<ellipse cx="323" cy="243" rx="55" ry="25" fill="#91a991" transform="rotate(35 323 243)"/>
+<ellipse cx="463" cy="230" rx="57" ry="26" fill="#91a991" transform="rotate(-35 463 230)"/>
+<ellipse cx="385" cy="206" rx="53" ry="24" fill="#66816f" transform="rotate(-85 385 206)"/>
+<path d="M340 380 Q380 355 420 380" stroke="#b99a55" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="380" y="490" text-anchor="middle" fill="#172b46" font-family="Georgia,serif" font-size="22">Together, we help possibilities grow.</text>
+</svg>
